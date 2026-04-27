@@ -1,0 +1,49 @@
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="sunGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFD700;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#FFA500;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="cloudGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#87CEEB;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#4682B4;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#667eea;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#764ba2;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background Circle -->
+  <circle cx="100" cy="100" r="95" fill="url(#bgGradient)" />
+  
+  <!-- Sun -->
+  <g transform="translate(100, 80)">
+    <!-- Sun rays -->
+    <g>
+      <rect x="-2" y="-35" width="4" height="8" fill="url(#sunGradient)" rx="2" transform="rotate(0)" />
+      <rect x="-2" y="-35" width="4" height="8" fill="url(#sunGradient)" rx="2" transform="rotate(45)" />
+      <rect x="-2" y="-35" width="4" height="8" fill="url(#sunGradient)" rx="2" transform="rotate(90)" />
+      <rect x="-2" y="-35" width="4" height="8" fill="url(#sunGradient)" rx="2" transform="rotate(135)" />
+      <rect x="-2" y="-35" width="4" height="8" fill="url(#sunGradient)" rx="2" transform="rotate(180)" />
+      <rect x="-2" y="-35" width="4" height="8" fill="url(#sunGradient)" rx="2" transform="rotate(225)" />
+      <rect x="-2" y="-35" width="4" height="8" fill="url(#sunGradient)" rx="2" transform="rotate(270)" />
+      <rect x="-2" y="-35" width="4" height="8" fill="url(#sunGradient)" rx="2" transform="rotate(315)" />
+    </g>
+    
+    <!-- Sun circle -->
+    <circle cx="0" cy="0" r="20" fill="url(#sunGradient)" />
+  </g>
+  
+  <!-- Cloud -->
+  <g transform="translate(100, 120)">
+    <ellipse cx="-15" cy="0" rx="18" ry="12" fill="url(#cloudGradient)" />
+    <ellipse cx="15" cy="0" rx="18" ry="12" fill="url(#cloudGradient)" />
+    <ellipse cx="0" cy="-5" rx="20" ry="14" fill="url(#cloudGradient)" />
+    <rect x="-25" y="-2" width="50" height="14" fill="url(#cloudGradient)" />
+  </g>
+  
+  <!-- Deacon Sholy Text -->
+  <text x="100" y="165" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="white">Deacon Sholy</text>
+  <text x="100" y="180" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="400" text-anchor="middle" fill="rgba(255,255,255,0.8)">Weather App</text>
+</svg>
